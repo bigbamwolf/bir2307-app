@@ -11,3 +11,11 @@ PENDING_2307_*.json
 2307_*.pdf
 pavilion_2026_docs/
 out/
+*.err
+*.out
+*.bak*
+*.bak_*
+.venv/
+logs/
+.claude/
+keepalive_shots/
